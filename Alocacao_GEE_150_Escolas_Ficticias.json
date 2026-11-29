@@ -1,0 +1,3812 @@
+{
+  "escolas": [
+    {
+      "id": 1,
+      "nome": "EM Fictícia de Teste 001",
+      "regiao": "1",
+      "metaMed": 1,
+      "atualMed": 0,
+      "metaCui": 2,
+      "atualCui": 3,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 5
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "nome": "EM Fictícia de Teste 002",
+      "regiao": "2",
+      "metaMed": 1,
+      "atualMed": 0,
+      "metaCui": 2,
+      "atualCui": 3,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 1
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "nome": "EM Fictícia de Teste 003",
+      "regiao": "3",
+      "metaMed": 1,
+      "atualMed": 0,
+      "metaCui": 1,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "nome": "EM Fictícia de Teste 004",
+      "regiao": "4",
+      "metaMed": 1,
+      "atualMed": 0,
+      "metaCui": 1,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Surdez",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 4
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "nome": "EM Fictícia de Teste 005",
+      "regiao": "5",
+      "metaMed": 1,
+      "atualMed": 0,
+      "metaCui": 1,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "TDAH",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "nome": "EM Fictícia de Teste 006",
+      "regiao": "6",
+      "metaMed": 3,
+      "atualMed": 2,
+      "metaCui": 2,
+      "atualCui": 3,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 3
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "nome": "EM Fictícia de Teste 007",
+      "regiao": "7",
+      "metaMed": 2,
+      "atualMed": 1,
+      "metaCui": 1,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Surdez",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 4
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 2
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "nome": "EM Fictícia de Teste 008",
+      "regiao": "8",
+      "metaMed": 4,
+      "atualMed": 3,
+      "metaCui": 2,
+      "atualCui": 3,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 1
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "nome": "EM Fictícia de Teste 009",
+      "regiao": "9",
+      "metaMed": 4,
+      "atualMed": 3,
+      "metaCui": 2,
+      "atualCui": 3,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 6
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 3
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "nome": "EM Fictícia de Teste 010",
+      "regiao": "1",
+      "metaMed": 2,
+      "atualMed": 2,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 7
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 7
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "nome": "EM Fictícia de Teste 011",
+      "regiao": "2",
+      "metaMed": 1,
+      "atualMed": 1,
+      "metaCui": 1,
+      "atualCui": 0,
+      "deficiencias": [
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "nome": "EM Fictícia de Teste 012",
+      "regiao": "3",
+      "metaMed": 4,
+      "atualMed": 4,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 6
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "nome": "EM Fictícia de Teste 013",
+      "regiao": "4",
+      "metaMed": 4,
+      "atualMed": 4,
+      "metaCui": 1,
+      "atualCui": 0,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 3
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 3
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "nome": "EM Fictícia de Teste 014",
+      "regiao": "5",
+      "metaMed": 4,
+      "atualMed": 4,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 7
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 8
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "nome": "EM Fictícia de Teste 015",
+      "regiao": "6",
+      "metaMed": 4,
+      "atualMed": 4,
+      "metaCui": 1,
+      "atualCui": 0,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 4
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "nome": "EM Fictícia de Teste 016",
+      "regiao": "7",
+      "metaMed": 1,
+      "atualMed": 1,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 3
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 8
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "nome": "EM Fictícia de Teste 017",
+      "regiao": "8",
+      "metaMed": 1,
+      "atualMed": 1,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Surdez",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 2
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "nome": "EM Fictícia de Teste 018",
+      "regiao": "9",
+      "metaMed": 3,
+      "atualMed": 3,
+      "metaCui": 1,
+      "atualCui": 0,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 8
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "nome": "EM Fictícia de Teste 019",
+      "regiao": "1",
+      "metaMed": 2,
+      "atualMed": 3,
+      "metaCui": 1,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "TDAH",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 8
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "nome": "EM Fictícia de Teste 020",
+      "regiao": "2",
+      "metaMed": 1,
+      "atualMed": 2,
+      "metaCui": 1,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 1
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 2
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "nome": "EM Fictícia de Teste 021",
+      "regiao": "3",
+      "metaMed": 3,
+      "atualMed": 4,
+      "metaCui": 1,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 7
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "nome": "EM Fictícia de Teste 022",
+      "regiao": "4",
+      "metaMed": 3,
+      "atualMed": 4,
+      "metaCui": 2,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 8
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 1
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "nome": "EM Fictícia de Teste 023",
+      "regiao": "5",
+      "metaMed": 2,
+      "atualMed": 3,
+      "metaCui": 2,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 4
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 2
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "nome": "EM Fictícia de Teste 024",
+      "regiao": "6",
+      "metaMed": 1,
+      "atualMed": 2,
+      "metaCui": 2,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 8
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "nome": "EM Fictícia de Teste 025",
+      "regiao": "7",
+      "metaMed": 2,
+      "atualMed": 3,
+      "metaCui": 2,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 6
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "nome": "EM Fictícia de Teste 026",
+      "regiao": "8",
+      "metaMed": 2,
+      "atualMed": 3,
+      "metaCui": 2,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Surdez",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 1
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "nome": "EM Fictícia de Teste 027",
+      "regiao": "9",
+      "metaMed": 4,
+      "atualMed": 5,
+      "metaCui": 2,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 1
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "nome": "EM Fictícia de Teste 028",
+      "regiao": "1",
+      "metaMed": 4,
+      "atualMed": 2,
+      "metaCui": 2,
+      "atualCui": 3,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 1
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 8
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "nome": "EM Fictícia de Teste 029",
+      "regiao": "2",
+      "metaMed": 1,
+      "atualMed": 0,
+      "metaCui": 2,
+      "atualCui": 3,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 3
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "nome": "EM Fictícia de Teste 030",
+      "regiao": "3",
+      "metaMed": 4,
+      "atualMed": 2,
+      "metaCui": 2,
+      "atualCui": 3,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 4
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "nome": "EM Fictícia de Teste 031",
+      "regiao": "4",
+      "metaMed": 1,
+      "atualMed": 0,
+      "metaCui": 2,
+      "atualCui": 3,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 5
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 7
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "nome": "EM Fictícia de Teste 032",
+      "regiao": "5",
+      "metaMed": 4,
+      "atualMed": 2,
+      "metaCui": 1,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 1
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 4
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "nome": "EM Fictícia de Teste 033",
+      "regiao": "6",
+      "metaMed": 3,
+      "atualMed": 1,
+      "metaCui": 2,
+      "atualCui": 3,
+      "deficiencias": [
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 2
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 4
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "nome": "EM Fictícia de Teste 034",
+      "regiao": "7",
+      "metaMed": 4,
+      "atualMed": 2,
+      "metaCui": 1,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "nome": "EM Fictícia de Teste 035",
+      "regiao": "8",
+      "metaMed": 1,
+      "atualMed": 0,
+      "metaCui": 2,
+      "atualCui": 3,
+      "deficiencias": [
+        {
+          "tipo": "Surdez",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 8
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "nome": "EM Fictícia de Teste 036",
+      "regiao": "9",
+      "metaMed": 3,
+      "atualMed": 1,
+      "metaCui": 2,
+      "atualCui": 3,
+      "deficiencias": [
+        {
+          "tipo": "TDAH",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "nome": "EM Fictícia de Teste 037",
+      "regiao": "1",
+      "metaMed": 2,
+      "atualMed": 4,
+      "metaCui": 1,
+      "atualCui": 0,
+      "deficiencias": [
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 3
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 8
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "nome": "EM Fictícia de Teste 038",
+      "regiao": "2",
+      "metaMed": 3,
+      "atualMed": 5,
+      "metaCui": 1,
+      "atualCui": 0,
+      "deficiencias": [
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 7
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "nome": "EM Fictícia de Teste 039",
+      "regiao": "3",
+      "metaMed": 4,
+      "atualMed": 6,
+      "metaCui": 1,
+      "atualCui": 0,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 6
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "nome": "EM Fictícia de Teste 040",
+      "regiao": "4",
+      "metaMed": 1,
+      "atualMed": 3,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 6
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "nome": "EM Fictícia de Teste 041",
+      "regiao": "5",
+      "metaMed": 3,
+      "atualMed": 5,
+      "metaCui": 1,
+      "atualCui": 0,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 6
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "nome": "EM Fictícia de Teste 042",
+      "regiao": "6",
+      "metaMed": 2,
+      "atualMed": 4,
+      "metaCui": 1,
+      "atualCui": 0,
+      "deficiencias": [
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 1
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "nome": "EM Fictícia de Teste 043",
+      "regiao": "7",
+      "metaMed": 1,
+      "atualMed": 3,
+      "metaCui": 1,
+      "atualCui": 0,
+      "deficiencias": [
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 3
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "nome": "EM Fictícia de Teste 044",
+      "regiao": "8",
+      "metaMed": 3,
+      "atualMed": 5,
+      "metaCui": 1,
+      "atualCui": 0,
+      "deficiencias": [
+        {
+          "tipo": "Surdez",
+          "quantidade": 3
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "nome": "EM Fictícia de Teste 045",
+      "regiao": "9",
+      "metaMed": 2,
+      "atualMed": 4,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 2
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "nome": "EM Fictícia de Teste 046",
+      "regiao": "1",
+      "metaMed": 4,
+      "atualMed": 3,
+      "metaCui": 2,
+      "atualCui": 3,
+      "deficiencias": [
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 2
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "nome": "EM Fictícia de Teste 047",
+      "regiao": "2",
+      "metaMed": 3,
+      "atualMed": 2,
+      "metaCui": 2,
+      "atualCui": 3,
+      "deficiencias": [
+        {
+          "tipo": "TDAH",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 8
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "nome": "EM Fictícia de Teste 048",
+      "regiao": "3",
+      "metaMed": 1,
+      "atualMed": 0,
+      "metaCui": 1,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 1
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 8
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "nome": "EM Fictícia de Teste 049",
+      "regiao": "4",
+      "metaMed": 4,
+      "atualMed": 3,
+      "metaCui": 1,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 5
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 7
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "nome": "EM Fictícia de Teste 050",
+      "regiao": "5",
+      "metaMed": 2,
+      "atualMed": 1,
+      "metaCui": 1,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "nome": "EM Fictícia de Teste 051",
+      "regiao": "6",
+      "metaMed": 1,
+      "atualMed": 0,
+      "metaCui": 1,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 3
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "nome": "EM Fictícia de Teste 052",
+      "regiao": "7",
+      "metaMed": 3,
+      "atualMed": 2,
+      "metaCui": 2,
+      "atualCui": 3,
+      "deficiencias": [
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 8
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "nome": "EM Fictícia de Teste 053",
+      "regiao": "8",
+      "metaMed": 1,
+      "atualMed": 0,
+      "metaCui": 2,
+      "atualCui": 3,
+      "deficiencias": [
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 4
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "nome": "EM Fictícia de Teste 054",
+      "regiao": "9",
+      "metaMed": 2,
+      "atualMed": 1,
+      "metaCui": 1,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Surdez",
+          "quantidade": 4
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "nome": "EM Fictícia de Teste 055",
+      "regiao": "1",
+      "metaMed": 1,
+      "atualMed": 1,
+      "metaCui": 1,
+      "atualCui": 0,
+      "deficiencias": [
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 3
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 6
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "nome": "EM Fictícia de Teste 056",
+      "regiao": "2",
+      "metaMed": 3,
+      "atualMed": 3,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "TDAH",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 8
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "nome": "EM Fictícia de Teste 057",
+      "regiao": "3",
+      "metaMed": 4,
+      "atualMed": 4,
+      "metaCui": 1,
+      "atualCui": 0,
+      "deficiencias": [
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 5
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 8
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "nome": "EM Fictícia de Teste 058",
+      "regiao": "4",
+      "metaMed": 3,
+      "atualMed": 3,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "TDAH",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "nome": "EM Fictícia de Teste 059",
+      "regiao": "5",
+      "metaMed": 3,
+      "atualMed": 3,
+      "metaCui": 1,
+      "atualCui": 0,
+      "deficiencias": [
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 6
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "nome": "EM Fictícia de Teste 060",
+      "regiao": "6",
+      "metaMed": 1,
+      "atualMed": 1,
+      "metaCui": 1,
+      "atualCui": 0,
+      "deficiencias": [
+        {
+          "tipo": "Surdez",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 3
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 4
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "nome": "EM Fictícia de Teste 061",
+      "regiao": "7",
+      "metaMed": 2,
+      "atualMed": 2,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "nome": "EM Fictícia de Teste 062",
+      "regiao": "8",
+      "metaMed": 2,
+      "atualMed": 2,
+      "metaCui": 1,
+      "atualCui": 0,
+      "deficiencias": [
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 3
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "nome": "EM Fictícia de Teste 063",
+      "regiao": "9",
+      "metaMed": 2,
+      "atualMed": 2,
+      "metaCui": 1,
+      "atualCui": 0,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 7
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "nome": "EM Fictícia de Teste 064",
+      "regiao": "1",
+      "metaMed": 4,
+      "atualMed": 5,
+      "metaCui": 2,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "nome": "EM Fictícia de Teste 065",
+      "regiao": "2",
+      "metaMed": 4,
+      "atualMed": 5,
+      "metaCui": 2,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Surdez",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 1
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 2
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "nome": "EM Fictícia de Teste 066",
+      "regiao": "3",
+      "metaMed": 1,
+      "atualMed": 2,
+      "metaCui": 1,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "TDAH",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 4
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "nome": "EM Fictícia de Teste 067",
+      "regiao": "4",
+      "metaMed": 1,
+      "atualMed": 2,
+      "metaCui": 2,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 6
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "nome": "EM Fictícia de Teste 068",
+      "regiao": "5",
+      "metaMed": 2,
+      "atualMed": 3,
+      "metaCui": 1,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 1
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "nome": "EM Fictícia de Teste 069",
+      "regiao": "6",
+      "metaMed": 1,
+      "atualMed": 2,
+      "metaCui": 2,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 8
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "nome": "EM Fictícia de Teste 070",
+      "regiao": "7",
+      "metaMed": 2,
+      "atualMed": 3,
+      "metaCui": 1,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "TDAH",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 1
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "nome": "EM Fictícia de Teste 071",
+      "regiao": "8",
+      "metaMed": 2,
+      "atualMed": 3,
+      "metaCui": 2,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 1
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 4
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "nome": "EM Fictícia de Teste 072",
+      "regiao": "9",
+      "metaMed": 2,
+      "atualMed": 3,
+      "metaCui": 2,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "TDAH",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 6
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "nome": "EM Fictícia de Teste 073",
+      "regiao": "1",
+      "metaMed": 2,
+      "atualMed": 0,
+      "metaCui": 1,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "TDAH",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 7
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "nome": "EM Fictícia de Teste 074",
+      "regiao": "2",
+      "metaMed": 3,
+      "atualMed": 1,
+      "metaCui": 1,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 3
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "nome": "EM Fictícia de Teste 075",
+      "regiao": "3",
+      "metaMed": 1,
+      "atualMed": 0,
+      "metaCui": 2,
+      "atualCui": 3,
+      "deficiencias": [
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "nome": "EM Fictícia de Teste 076",
+      "regiao": "4",
+      "metaMed": 4,
+      "atualMed": 2,
+      "metaCui": 1,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 7
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "nome": "EM Fictícia de Teste 077",
+      "regiao": "5",
+      "metaMed": 3,
+      "atualMed": 1,
+      "metaCui": 1,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 2
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 6
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "nome": "EM Fictícia de Teste 078",
+      "regiao": "6",
+      "metaMed": 1,
+      "atualMed": 0,
+      "metaCui": 2,
+      "atualCui": 3,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 2
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "nome": "EM Fictícia de Teste 079",
+      "regiao": "7",
+      "metaMed": 4,
+      "atualMed": 2,
+      "metaCui": 2,
+      "atualCui": 3,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 5
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 8
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "nome": "EM Fictícia de Teste 080",
+      "regiao": "8",
+      "metaMed": 1,
+      "atualMed": 0,
+      "metaCui": 2,
+      "atualCui": 3,
+      "deficiencias": [
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 8
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 7
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "nome": "EM Fictícia de Teste 081",
+      "regiao": "9",
+      "metaMed": 1,
+      "atualMed": 0,
+      "metaCui": 1,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 5
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 8
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "nome": "EM Fictícia de Teste 082",
+      "regiao": "1",
+      "metaMed": 4,
+      "atualMed": 6,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 1
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "nome": "EM Fictícia de Teste 083",
+      "regiao": "2",
+      "metaMed": 4,
+      "atualMed": 6,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Surdez",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 2
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 6
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "nome": "EM Fictícia de Teste 084",
+      "regiao": "3",
+      "metaMed": 2,
+      "atualMed": 4,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "TDAH",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 6
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "nome": "EM Fictícia de Teste 085",
+      "regiao": "4",
+      "metaMed": 3,
+      "atualMed": 5,
+      "metaCui": 1,
+      "atualCui": 0,
+      "deficiencias": [
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 3
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "nome": "EM Fictícia de Teste 086",
+      "regiao": "5",
+      "metaMed": 2,
+      "atualMed": 4,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 6
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "nome": "EM Fictícia de Teste 087",
+      "regiao": "6",
+      "metaMed": 4,
+      "atualMed": 6,
+      "metaCui": 1,
+      "atualCui": 0,
+      "deficiencias": [
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 2
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "nome": "EM Fictícia de Teste 088",
+      "regiao": "7",
+      "metaMed": 2,
+      "atualMed": 4,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 4
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "nome": "EM Fictícia de Teste 089",
+      "regiao": "8",
+      "metaMed": 3,
+      "atualMed": 5,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 2
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 2
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "nome": "EM Fictícia de Teste 090",
+      "regiao": "9",
+      "metaMed": 2,
+      "atualMed": 4,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Surdez",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 4
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "nome": "EM Fictícia de Teste 091",
+      "regiao": "1",
+      "metaMed": 3,
+      "atualMed": 2,
+      "metaCui": 1,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 1
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 7
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "nome": "EM Fictícia de Teste 092",
+      "regiao": "2",
+      "metaMed": 1,
+      "atualMed": 0,
+      "metaCui": 1,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 7
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 2
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "nome": "EM Fictícia de Teste 093",
+      "regiao": "3",
+      "metaMed": 3,
+      "atualMed": 2,
+      "metaCui": 1,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "nome": "EM Fictícia de Teste 094",
+      "regiao": "4",
+      "metaMed": 4,
+      "atualMed": 3,
+      "metaCui": 2,
+      "atualCui": 3,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 3
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 7
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "nome": "EM Fictícia de Teste 095",
+      "regiao": "5",
+      "metaMed": 2,
+      "atualMed": 1,
+      "metaCui": 2,
+      "atualCui": 3,
+      "deficiencias": [
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 1
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 3
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "nome": "EM Fictícia de Teste 096",
+      "regiao": "6",
+      "metaMed": 3,
+      "atualMed": 2,
+      "metaCui": 2,
+      "atualCui": 3,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 6
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "nome": "EM Fictícia de Teste 097",
+      "regiao": "7",
+      "metaMed": 2,
+      "atualMed": 1,
+      "metaCui": 1,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 1
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "nome": "EM Fictícia de Teste 098",
+      "regiao": "8",
+      "metaMed": 1,
+      "atualMed": 0,
+      "metaCui": 1,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Surdez",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 4
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "nome": "EM Fictícia de Teste 099",
+      "regiao": "9",
+      "metaMed": 3,
+      "atualMed": 2,
+      "metaCui": 1,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 5
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 4
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "nome": "EM Fictícia de Teste 100",
+      "regiao": "1",
+      "metaMed": 3,
+      "atualMed": 3,
+      "metaCui": 1,
+      "atualCui": 0,
+      "deficiencias": [
+        {
+          "tipo": "Surdez",
+          "quantidade": 7
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 2
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "nome": "EM Fictícia de Teste 101",
+      "regiao": "2",
+      "metaMed": 2,
+      "atualMed": 2,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 8
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "nome": "EM Fictícia de Teste 102",
+      "regiao": "3",
+      "metaMed": 2,
+      "atualMed": 2,
+      "metaCui": 1,
+      "atualCui": 0,
+      "deficiencias": [
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 2
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "nome": "EM Fictícia de Teste 103",
+      "regiao": "4",
+      "metaMed": 4,
+      "atualMed": 4,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 3
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "nome": "EM Fictícia de Teste 104",
+      "regiao": "5",
+      "metaMed": 3,
+      "atualMed": 3,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 4
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 8
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "nome": "EM Fictícia de Teste 105",
+      "regiao": "6",
+      "metaMed": 4,
+      "atualMed": 4,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Surdez",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 8
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "nome": "EM Fictícia de Teste 106",
+      "regiao": "7",
+      "metaMed": 4,
+      "atualMed": 4,
+      "metaCui": 1,
+      "atualCui": 0,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 1
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "nome": "EM Fictícia de Teste 107",
+      "regiao": "8",
+      "metaMed": 3,
+      "atualMed": 3,
+      "metaCui": 1,
+      "atualCui": 0,
+      "deficiencias": [
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 8
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 2
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "nome": "EM Fictícia de Teste 108",
+      "regiao": "9",
+      "metaMed": 4,
+      "atualMed": 4,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 2
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "nome": "EM Fictícia de Teste 109",
+      "regiao": "1",
+      "metaMed": 4,
+      "atualMed": 5,
+      "metaCui": 1,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 4
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 2
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "nome": "EM Fictícia de Teste 110",
+      "regiao": "2",
+      "metaMed": 3,
+      "atualMed": 4,
+      "metaCui": 2,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Surdez",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "nome": "EM Fictícia de Teste 111",
+      "regiao": "3",
+      "metaMed": 4,
+      "atualMed": 5,
+      "metaCui": 1,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "nome": "EM Fictícia de Teste 112",
+      "regiao": "4",
+      "metaMed": 1,
+      "atualMed": 2,
+      "metaCui": 2,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 4
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "nome": "EM Fictícia de Teste 113",
+      "regiao": "5",
+      "metaMed": 1,
+      "atualMed": 2,
+      "metaCui": 1,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 7
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "nome": "EM Fictícia de Teste 114",
+      "regiao": "6",
+      "metaMed": 3,
+      "atualMed": 4,
+      "metaCui": 1,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 6
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "nome": "EM Fictícia de Teste 115",
+      "regiao": "7",
+      "metaMed": 2,
+      "atualMed": 3,
+      "metaCui": 1,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Surdez",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 6
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 4
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "nome": "EM Fictícia de Teste 116",
+      "regiao": "8",
+      "metaMed": 2,
+      "atualMed": 3,
+      "metaCui": 2,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Surdez",
+          "quantidade": 2
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 8
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "nome": "EM Fictícia de Teste 117",
+      "regiao": "9",
+      "metaMed": 3,
+      "atualMed": 4,
+      "metaCui": 1,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 1
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 4
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "nome": "EM Fictícia de Teste 118",
+      "regiao": "1",
+      "metaMed": 4,
+      "atualMed": 2,
+      "metaCui": 1,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 7
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "nome": "EM Fictícia de Teste 119",
+      "regiao": "2",
+      "metaMed": 2,
+      "atualMed": 0,
+      "metaCui": 2,
+      "atualCui": 3,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 7
+        }
+      ]
+    },
+    {
+      "id": 120,
+      "nome": "EM Fictícia de Teste 120",
+      "regiao": "3",
+      "metaMed": 4,
+      "atualMed": 2,
+      "metaCui": 1,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 4
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 3
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "nome": "EM Fictícia de Teste 121",
+      "regiao": "4",
+      "metaMed": 1,
+      "atualMed": 0,
+      "metaCui": 2,
+      "atualCui": 3,
+      "deficiencias": [
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 6
+        }
+      ]
+    },
+    {
+      "id": 122,
+      "nome": "EM Fictícia de Teste 122",
+      "regiao": "5",
+      "metaMed": 4,
+      "atualMed": 2,
+      "metaCui": 1,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 3
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "nome": "EM Fictícia de Teste 123",
+      "regiao": "6",
+      "metaMed": 2,
+      "atualMed": 0,
+      "metaCui": 2,
+      "atualCui": 3,
+      "deficiencias": [
+        {
+          "tipo": "Surdez",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 4
+        }
+      ]
+    },
+    {
+      "id": 124,
+      "nome": "EM Fictícia de Teste 124",
+      "regiao": "7",
+      "metaMed": 2,
+      "atualMed": 0,
+      "metaCui": 2,
+      "atualCui": 3,
+      "deficiencias": [
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 4
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 4
+        }
+      ]
+    },
+    {
+      "id": 125,
+      "nome": "EM Fictícia de Teste 125",
+      "regiao": "8",
+      "metaMed": 3,
+      "atualMed": 1,
+      "metaCui": 2,
+      "atualCui": 3,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 7
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 8
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "nome": "EM Fictícia de Teste 126",
+      "regiao": "9",
+      "metaMed": 2,
+      "atualMed": 0,
+      "metaCui": 2,
+      "atualCui": 3,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 4
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 1
+        }
+      ]
+    },
+    {
+      "id": 127,
+      "nome": "EM Fictícia de Teste 127",
+      "regiao": "1",
+      "metaMed": 3,
+      "atualMed": 5,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 6
+        }
+      ]
+    },
+    {
+      "id": 128,
+      "nome": "EM Fictícia de Teste 128",
+      "regiao": "2",
+      "metaMed": 2,
+      "atualMed": 4,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 4
+        }
+      ]
+    },
+    {
+      "id": 129,
+      "nome": "EM Fictícia de Teste 129",
+      "regiao": "3",
+      "metaMed": 4,
+      "atualMed": 6,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 8
+        }
+      ]
+    },
+    {
+      "id": 130,
+      "nome": "EM Fictícia de Teste 130",
+      "regiao": "4",
+      "metaMed": 4,
+      "atualMed": 6,
+      "metaCui": 1,
+      "atualCui": 0,
+      "deficiencias": [
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 7
+        }
+      ]
+    },
+    {
+      "id": 131,
+      "nome": "EM Fictícia de Teste 131",
+      "regiao": "5",
+      "metaMed": 2,
+      "atualMed": 4,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "TDAH",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 6
+        }
+      ]
+    },
+    {
+      "id": 132,
+      "nome": "EM Fictícia de Teste 132",
+      "regiao": "6",
+      "metaMed": 3,
+      "atualMed": 5,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 8
+        }
+      ]
+    },
+    {
+      "id": 133,
+      "nome": "EM Fictícia de Teste 133",
+      "regiao": "7",
+      "metaMed": 4,
+      "atualMed": 6,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Surdez",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 8
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 3
+        }
+      ]
+    },
+    {
+      "id": 134,
+      "nome": "EM Fictícia de Teste 134",
+      "regiao": "8",
+      "metaMed": 4,
+      "atualMed": 6,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Surdez",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 4
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 4
+        }
+      ]
+    },
+    {
+      "id": 135,
+      "nome": "EM Fictícia de Teste 135",
+      "regiao": "9",
+      "metaMed": 3,
+      "atualMed": 5,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Surdez",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 2
+        }
+      ]
+    },
+    {
+      "id": 136,
+      "nome": "EM Fictícia de Teste 136",
+      "regiao": "1",
+      "metaMed": 4,
+      "atualMed": 3,
+      "metaCui": 2,
+      "atualCui": 3,
+      "deficiencias": [
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 5
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 6
+        }
+      ]
+    },
+    {
+      "id": 137,
+      "nome": "EM Fictícia de Teste 137",
+      "regiao": "2",
+      "metaMed": 4,
+      "atualMed": 3,
+      "metaCui": 2,
+      "atualCui": 3,
+      "deficiencias": [
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 3
+        }
+      ]
+    },
+    {
+      "id": 138,
+      "nome": "EM Fictícia de Teste 138",
+      "regiao": "3",
+      "metaMed": 4,
+      "atualMed": 3,
+      "metaCui": 1,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 2
+        }
+      ]
+    },
+    {
+      "id": 139,
+      "nome": "EM Fictícia de Teste 139",
+      "regiao": "4",
+      "metaMed": 4,
+      "atualMed": 3,
+      "metaCui": 1,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 8
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": 140,
+      "nome": "EM Fictícia de Teste 140",
+      "regiao": "5",
+      "metaMed": 4,
+      "atualMed": 3,
+      "metaCui": 1,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "TDAH",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 5
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 1
+        }
+      ]
+    },
+    {
+      "id": 141,
+      "nome": "EM Fictícia de Teste 141",
+      "regiao": "6",
+      "metaMed": 2,
+      "atualMed": 1,
+      "metaCui": 1,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 4
+        }
+      ]
+    },
+    {
+      "id": 142,
+      "nome": "EM Fictícia de Teste 142",
+      "regiao": "7",
+      "metaMed": 1,
+      "atualMed": 0,
+      "metaCui": 2,
+      "atualCui": 3,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 8
+        }
+      ]
+    },
+    {
+      "id": 143,
+      "nome": "EM Fictícia de Teste 143",
+      "regiao": "8",
+      "metaMed": 2,
+      "atualMed": 1,
+      "metaCui": 1,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 8
+        }
+      ]
+    },
+    {
+      "id": 144,
+      "nome": "EM Fictícia de Teste 144",
+      "regiao": "9",
+      "metaMed": 4,
+      "atualMed": 3,
+      "metaCui": 1,
+      "atualCui": 2,
+      "deficiencias": [
+        {
+          "tipo": "Surdez",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 4
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 4
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 8
+        }
+      ]
+    },
+    {
+      "id": 145,
+      "nome": "EM Fictícia de Teste 145",
+      "regiao": "1",
+      "metaMed": 1,
+      "atualMed": 1,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 1
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 4
+        }
+      ]
+    },
+    {
+      "id": 146,
+      "nome": "EM Fictícia de Teste 146",
+      "regiao": "2",
+      "metaMed": 1,
+      "atualMed": 1,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 5
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 1
+        }
+      ]
+    },
+    {
+      "id": 147,
+      "nome": "EM Fictícia de Teste 147",
+      "regiao": "3",
+      "metaMed": 1,
+      "atualMed": 1,
+      "metaCui": 2,
+      "atualCui": 1,
+      "deficiencias": [
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 3
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": 148,
+      "nome": "EM Fictícia de Teste 148",
+      "regiao": "4",
+      "metaMed": 4,
+      "atualMed": 4,
+      "metaCui": 1,
+      "atualCui": 0,
+      "deficiencias": [
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 1
+        },
+        {
+          "tipo": "Baixa Visão",
+          "quantidade": 7
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Deficiência Múltipla",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": 149,
+      "nome": "EM Fictícia de Teste 149",
+      "regiao": "5",
+      "metaMed": 1,
+      "atualMed": 1,
+      "metaCui": 1,
+      "atualCui": 0,
+      "deficiencias": [
+        {
+          "tipo": "Altas Habilidades/Superdotação",
+          "quantidade": 8
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 7
+        },
+        {
+          "tipo": "TDAH",
+          "quantidade": 3
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Síndrome de Down",
+          "quantidade": 1
+        }
+      ]
+    },
+    {
+      "id": 150,
+      "nome": "EM Fictícia de Teste 150",
+      "regiao": "6",
+      "metaMed": 4,
+      "atualMed": 4,
+      "metaCui": 1,
+      "atualCui": 0,
+      "deficiencias": [
+        {
+          "tipo": "TDAH",
+          "quantidade": 7
+        },
+        {
+          "tipo": "Deficiência Física",
+          "quantidade": 2
+        },
+        {
+          "tipo": "Surdez",
+          "quantidade": 6
+        },
+        {
+          "tipo": "Deficiência Intelectual",
+          "quantidade": 6
+        }
+      ]
+    }
+  ],
+  "seq": 151,
+  "exportadoEm": "2026-11-29T08:00:00.000Z"
+}
